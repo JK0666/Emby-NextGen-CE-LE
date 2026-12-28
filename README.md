@@ -4,6 +4,8 @@
 
 Sync Emby libraries, browse dynamic nodes and play ISO images. This unofficial edition builds on quickmic’s Emby NextGen 12.5.5.
 
+⚠️ 115 limits simultaneous connections. Downloads and streams on the same account can compete for available connections.
+
 [Overview](https://jk0666.github.io/repository.jk0666/Emby-NextGen-CE-LE.html) · [Add-ons](https://jk0666.github.io/repository.jk0666/) · [Previous versions](https://jk0666.github.io/repository.jk0666/Emby-NextGen-CE-LE.html#history)
 
 ## Download
@@ -18,6 +20,8 @@ Sync Emby libraries, browse dynamic nodes and play ISO images. This unofficial e
 先安装主服务，再按 Kodi 提示安装 Video Helper。没有提示时可手动安装。与官方插件共用 ID，切换前请备份设置并核对更新来源。CoreELEC 验收及网盘挂载 ISO 实播仍待确认。
 
 基于官方 Emby NextGen 12.5.5 的非官方 CE／LE 增强版。
+
+⚠️ 留意 115 网盘并发连接上限，同一账户同时进行多项下载或播放可能互相占线。
 
 ### 功能
 
@@ -40,6 +44,8 @@ Sync Emby libraries, browse dynamic nodes and play ISO images. This unofficial e
 <summary><strong>繁體中文</strong></summary>
 
 同步 Emby 媒體庫、瀏覽動態分庫及播放 ISO 原盤。這是以 quickmic 12.5.5 為基礎的非官方增強版。
+
+⚠️ 留意 115 網盤並發連線上限，同一帳戶同時進行多項下載或播放可能互相佔線。
 
 先安裝主服務，再按 Kodi 提示安裝 Video Helper，便可瀏覽動態分庫。沒有提示時可手動安裝。與官方插件共用 ID，切換來源前請備份設定並核對更新來源。
 
